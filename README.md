@@ -11,10 +11,6 @@
 #### 软件简介：
 FFHOME NSGame Manager 软件全称 FFHOME Nintendo Switch Game Manager，它是一款整理（处理）你拥有的Switch游戏文件的一款小工具，包括文件信息查看、批量更名和文件处理等功能。
 
-#### 版权所有：
-
-软件归菲菲的家版权所有，转载请注明转自ffhome.com网站，国产原创值得尊重！
-
 #### 软件特点：
 
 * 支持Win10和Win11操作系统，并同时提供功能完全相同的32-bit和原生64-bit版本
